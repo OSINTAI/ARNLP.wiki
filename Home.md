@@ -7,4 +7,5 @@
 **Download** [AlKhalil Morpho Sys 2](http://resources.oujda-nlp-team.net:9090/home#data1)
 # **Adawat**
 **Download** [Adawat](https://sourceforge.net/projects/adawat/files/latest/download)
-
+# **Farasa**
+**Download** [Farasa](http://qatsdemo.cloudapp.net/farasa/)
